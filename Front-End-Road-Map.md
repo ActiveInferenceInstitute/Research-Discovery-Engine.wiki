@@ -26,26 +26,5 @@ For each scoring dimension in the system, development should progress as follows
 
 Each dimension will require the following inputs across milestones:
 
-# 1. **PoC**: Website
-## User Journey (UJ) 1: Pseudo Field Topology
-1. User Points to Folder of PDS
-2. Visualizes Field topology  
 
-##  UJ 2 Output: Personalized Topic Space
-1. User Drops in Draft of Research Paper
-2. Visualizes topics of existing paper within field topology 
-
-## UJ 2 Output: Score Text and Vis
-1. User see Score output
-2. Visualizes Score (e.g. Radar Chart)
-3. User Identifies path within Personalized Topic Space to raise Socre
-
-## UJ 2 Output: 
-
-# 2. **MVP**: Metadata and context
-
-
-# 3. **V1**: Calculation parameters
-# 4. **V2**: Benchmarks and targets
-# 5. **Future**: Relationship mappings to other dimensions
 
