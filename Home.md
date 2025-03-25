@@ -8,32 +8,95 @@ Thanks for joining us on our mission to minimize the uncertainty of the cosmos b
 
 ## Architecture
 ```mermaid
-graph TD
-    A[IntelliDE Backend Engine] --> B[Topic Modeling Track]
-    A --> C[PDF Analysis Track]
-    
+graph TD;
+    %% IntelliDE Core
+    IDE[IntelliDE Backend Engine] --> TM[Topic Modeling Track]
+    IDE --> PDF[PDF Analysis Track]
+
     %% Topic Modeling Track
-    B --> D[Database of Reports]
-    D --> E[Multi-Agent Approach]
-    D --> F[Obsidian Knowledge Base]
-    E -- Andrew --> G[Topic Reconstruction]
-    F -- Daniel --> H[Knowledge Structure]
-    G --> I[Unified Topic Model]
-    H --> I
-    
+    TM --> DB[Database of Reports]
+    DB --> MA[Multi-Agent Approach]
+    DB --> OKB[Obsidian Knowledge Base]
+    MA -- Andrew --> TR[Topic Reconstruction]
+    OKB -- Daniel --> KS[Knowledge Structure]
+    TR --> UTM[Unified Topic Model]
+    KS --> UTM
+
     %% PDF Analysis Track
-    C --> J[User PDF Ingestion]
-    J --> K[Content Analysis]
-    K --> L[Topic Extraction]
-    L --> M[Visualization Engine]
-    
+    PDF --> PI[User PDF Ingestion]
+    PI --> CA[Content Analysis]
+    CA --> TE[Topic Extraction]
+    TE --> VE[Visualization Engine]
+
     %% Integration for Demo
-    I --> N[Integrated Demo]
-    M --> N
-    
-    %% Description Boxes
-    style A fill:#f9d5e5,stroke:#333,stroke-width:2px
-    style B fill:#d0e0e3,stroke:#333,stroke-width:1px
-    style C fill:#d0e0e3,stroke:#333,stroke-width:1px
-    style N fill:#d5f5e3,stroke:#333,stroke-width:2px
+    UTM --> ID[Integrated Demo]
+    VE --> ID
+
+    %% MKG_Multi_Agent Components
+    RC[Raw Conversations] --> PC[process_conversations.py]
+    PC --> CL[conversations_list.json]
+    CL --> IQ[infer_queries_batch.py]
+    IQ --> RR[Research Requests]
+    IQ --> NA[Network Analysis]
+    IQ --> CUA[Cultural Analysis]
+    IQ --> SA[Statistical Analysis]
+
+    %% Output Directories
+    subgraph Outputs
+    RR --> RRMD[/research_requests/*.md/]
+    NA --> VIS[/visualizations/]
+    CUA --> CUAD[/cultural_analysis/]
+    SA --> STATS[/statistics/]
+    end
+
+    %% Future Enhancements
+    FE[Future Enhancements] --> AE[Advanced Sentiment Analysis]
+    FE --> CV[Custom Visualization Themes]
+    FE --> IF[Integration Features/API]
+
+    %% Diffusion-of-Thoughts
+    DOT[Diffusion-of-Thoughts] --> NLP[NLP Analysis]
+    NLP --> KE[Knowledge Extraction]
+    KE --> KG[Knowledge Graph Construction]
+    KG --> LG[Logical Graph Generation - Category Theory]
+
+    %% Active Inference
+    AI[Active Inference Module] --> HG[Hypothesis Generation]
+    HG --> SI[Swarm Intelligence]
+    SI --> FK[Formal Knowledge Representation]
+
+    %% Status Legend
+    style IDE fill:#d5f5e3,stroke:#333,stroke-width:2px
+    style TM fill:#d5f5e3,stroke:#333
+    style PDF fill:#d5f5e3,stroke:#333
+    style DB fill:#f9e79f,stroke:#333
+    style MA fill:#f5b7b1,stroke:#333
+    style OKB fill:#d5f5e3,stroke:#333
+    style TR fill:#f9e79f,stroke:#333
+    style KS fill:#f9e79f,stroke:#333
+    style UTM fill:#f9e79f,stroke:#333
+    style PI fill:#d5f5e3,stroke:#333
+    style CA fill:#f9e79f,stroke:#333
+    style TE fill:#f9e79f,stroke:#333
+    style VE fill:#f9e79f,stroke:#333
+    style ID fill:#f5b7b1,stroke:#333
+    style RC fill:#d5f5e3,stroke:#333
+    style PC fill:#d5f5e3,stroke:#333
+    style CL fill:#d5f5e3,stroke:#333
+    style IQ fill:#f9e79f,stroke:#333
+    style RR fill:#f9e79f,stroke:#333
+    style NA fill:#f5b7b1,stroke:#333
+    style CUA fill:#f5b7b1,stroke:#333
+    style SA fill:#f5b7b1,stroke:#333
+    style FE fill:#f5b7b1,stroke:#333
+    style DOT fill:#f9e79f,stroke:#333
+    style NLP fill:#f9e79f,stroke:#333
+    style KE fill:#f9e79f,stroke:#333
+    style KG fill:#f9e79f,stroke:#333
+    style LG fill:#f5b7b1,stroke:#333
+    style AI fill:#f9e79f,stroke:#333
+    style HG fill:#f9e79f,stroke:#333
+    style SI fill:#f5b7b1,stroke:#333
+    style FK fill:#f5b7b1,stroke:#333
+
 ```
