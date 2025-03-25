@@ -7,6 +7,8 @@ Thanks for joining us on our mission to minimize the uncertainty of the cosmos b
 [[Front End Road Map]]
 
 ## Architecture
+[Mermaid Editor](https://www.mermaidchart.com/app/projects/f47c6147-0408-4026-8610-52697c08ad6c/diagrams/7585c1ff-f365-4e4b-882b-04b691ff6847/version/v0.1/edit)
+
 ```mermaid
 graph TD;
     %% IntelliDE Core
@@ -65,38 +67,39 @@ graph TD;
     HG --> SI[Swarm Intelligence]
     SI --> FK[Formal Knowledge Representation]
 
-    %% Status Legend
-    style IDE fill:#d5f5e3,stroke:#333,stroke-width:2px
-    style TM fill:#d5f5e3,stroke:#333
-    style PDF fill:#d5f5e3,stroke:#333
-    style DB fill:#f9e79f,stroke:#333
-    style MA fill:#f5b7b1,stroke:#333
-    style OKB fill:#d5f5e3,stroke:#333
-    style TR fill:#f9e79f,stroke:#333
-    style KS fill:#f9e79f,stroke:#333
-    style UTM fill:#f9e79f,stroke:#333
-    style PI fill:#d5f5e3,stroke:#333
-    style CA fill:#f9e79f,stroke:#333
-    style TE fill:#f9e79f,stroke:#333
-    style VE fill:#f9e79f,stroke:#333
-    style ID fill:#f5b7b1,stroke:#333
-    style RC fill:#d5f5e3,stroke:#333
-    style PC fill:#d5f5e3,stroke:#333
-    style CL fill:#d5f5e3,stroke:#333
-    style IQ fill:#f9e79f,stroke:#333
-    style RR fill:#f9e79f,stroke:#333
-    style NA fill:#f5b7b1,stroke:#333
-    style CUA fill:#f5b7b1,stroke:#333
-    style SA fill:#f5b7b1,stroke:#333
-    style FE fill:#f5b7b1,stroke:#333
-    style DOT fill:#f9e79f,stroke:#333
-    style NLP fill:#f9e79f,stroke:#333
-    style KE fill:#f9e79f,stroke:#333
-    style KG fill:#f9e79f,stroke:#333
-    style LG fill:#f5b7b1,stroke:#333
-    style AI fill:#f9e79f,stroke:#333
-    style HG fill:#f9e79f,stroke:#333
-    style SI fill:#f5b7b1,stroke:#333
-    style FK fill:#f5b7b1,stroke:#333
+    %% Status Legend with adjusted font colors
+    style IDE fill:#d5f5e3,stroke:#333,stroke-width:2px,color:#000
+    style TM fill:#d5f5e3,stroke:#333,color:#000
+    style PDF fill:#d5f5e3,stroke:#333,color:#000
+    style DB fill:#f9e79f,stroke:#333,color:#000
+    style MA fill:#f5b7b1,stroke:#333,color:#000
+    style OKB fill:#d5f5e3,stroke:#333,color:#000
+    style TR fill:#f9e79f,stroke:#333,color:#000
+    style KS fill:#f9e79f,stroke:#333,color:#000
+    style UTM fill:#f9e79f,stroke:#333,color:#000
+    style PI fill:#d5f5e3,stroke:#333,color:#000
+    style CA fill:#f9e79f,stroke:#333,color:#000
+    style TE fill:#f9e79f,stroke:#333,color:#000
+    style VE fill:#f9e79f,stroke:#333,color:#000
+    style ID fill:#f5b7b1,stroke:#333,color:#000
+    style RC fill:#d5f5e3,stroke:#333,color:#000
+    style PC fill:#d5f5e3,stroke:#333,color:#000
+    style CL fill:#d5f5e3,stroke:#333,color:#000
+    style IQ fill:#f9e79f,stroke:#333,color:#000
+    style RR fill:#f9e79f,stroke:#333,color:#000
+    style NA fill:#f5b7b1,stroke:#333,color:#000
+    style CUA fill:#f5b7b1,stroke:#333,color:#000
+    style SA fill:#f5b7b1,stroke:#333,color:#000
+    style FE fill:#f5b7b1,stroke:#333,color:#000
+    style DOT fill:#f9e79f,stroke:#333,color:#000
+    style NLP fill:#f9e79f,stroke:#333,color:#000
+    style KE fill:#f9e79f,stroke:#333,color:#000
+    style KG fill:#f9e79f,stroke:#333,color:#000
+    style LG fill:#f5b7b1,stroke:#333,color:#000
+    style AI fill:#f9e79f,stroke:#333,color:#000
+    style HG fill:#f9e79f,stroke:#333,color:#000
+    style SI fill:#f5b7b1,stroke:#333,color:#000
+    style FK fill:#f5b7b1,stroke:#333,color:#000
+
 
 ```
