@@ -8,7 +8,12 @@ Thanks for joining us on our mission to minimize the uncertainty of the cosmos b
 
 [[Back End Road Map]]
 
-## User Stories
+# User Journeys
+
+## 
+
+
+## Curiou
 
 ## Architecture
 [Mermaid Editor](https://www.mermaidchart.com/app/projects/f47c6147-0408-4026-8610-52697c08ad6c/diagrams/7585c1ff-f365-4e4b-882b-04b691ff6847/version/v0.1/edit)
