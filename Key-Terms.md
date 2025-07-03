@@ -1,26 +1,18 @@
-graph LR;
-  A[Discovery Engine Core] --> B[Conceptual Ecology]
-  A --> C[Knowledge-Gap Engine]
-  A --> D[Causal Trajectory Synthesis]
-  A --> E[CT-GIN Framework]
-  A --> F[Active Inference Agents]
-  
-  subgraph “Borrowed Disciplines”
-    G[Network Science]
-    H[Graph Theory]
-    I[Information Theory]
-    J[Category Theory]
-    K[Machine Learning]
-    L[Reinforcement Learning]
-    M[Statistical Physics]
-  end
-  
-  B --> G
-  C --> G
-  C --> H
-  C --> I
-  D --> H
-  E --> J
-  F --> M
-  F --> L
-  F --> K
+Below are the terms either bespoke to the Discovery Engine product (novel) or exist in the literature of disciplines we leverage (borrowed) to build the underlying components of our system. 
+
+| Term                                                   | Classification | Discipline / Origin                        | Description                                                                    | Links                                                                                             |
+| ------------------------------------------------------ | -------------- | ------------------------------------------ | ------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------- |
+| [[Conceptual Ecology]]                                 | Novel          | —                                          | A structured map of domain concepts and their interrelationships               | [[Discovery Path Prototype]]                                                                      |
+| [[Probabilistic Knowledge-Gap Engine]]                 | Novel          | Network Science, Graph Theory              | Identifies and ranks likely missing links in a knowledge graph                 | [[Discovery Path Prototype]]                                                                      |
+| [[Causal Trajectory Synthesis]]                        | Novel          | Graph Theory, Algorithm Design             | Generates multi-step hypothesis paths through concept networks                 | [[Discovery Path Prototype]]                                                                      |
+| [[CT-GIN Framework]]                                   | Novel          | Category Theory, Knowledge Graphs          | Category-theoretic templates coupled with graph embeddings for structured reasoning | [[IntelliDE README]]                                                                             |
+| [[Active Inference Agents]]                            | Novel          | Active Inference, Free-Energy Principle    | Autonomous agents that minimize variational free energy to guide exploration   | [[Buehler & Pashea (Active Inference Integration)]]                                               |
+| [[Knowledge Graph]]                                    | Borrowed       | Graph Theory, Semantic Web                 | A graph-based representation of entities and their semantic relationships      | [Wikipedia](https://en.wikipedia.org/wiki/Knowledge_graph)                                        |
+| [[Network Centrality]] (Degree, PageRank, Betweenness) | Borrowed       | Network Science                            | Measures of node importance in graphs                                           | [Centrality](https://en.wikipedia.org/wiki/Centrality)                                           |
+| [[Community Detection (Louvain)]]                      | Borrowed       | Network Science                            | Algorithm for uncovering modular structure (clusters) in large networks        | [Louvain Modularity](https://en.wikipedia.org/wiki/Louvain_modularity)                            |
+| [[Co-occurrence Network & Shannon Entropy]]            | Borrowed       | Information Theory                         | Builds term-co-occurrence networks and quantifies uncertainty via entropy      | [Co-occurrence Network](https://en.wikipedia.org/wiki/Co-occurrence_network), [Entropy](https://en.wikipedia.org/wiki/Entropy_(information_theory)) |
+| [[Graph Isomorphism Networks]]                         | Borrowed       | Graph Neural Networks                      | GNN architectures that test graph isomorphism invariance                       | [GIN Paper](https://arxiv.org/abs/1810.00826)                                                     |
+| [[Functors, Limits/Colimits]]                          | Borrowed       | Category Theory                            | Fundamental constructs for mapping and composing abstract structures           | [Functor](https://en.wikipedia.org/wiki/Functor), [Limit](https://en.wikipedia.org/wiki/Limit_(category_theory)) |
+| [[Free-Energy Minimization]]                           | Borrowed       | Statistical Physics, Variational Inference | Principle guiding probabilistic inference via energy-based optimization        | [Free Energy Principle](https://en.wikipedia.org/wiki/Free_energy_principle)                      |
+| [[Bayesian Embedding Updates]]                         | Borrowed       | Bayesian Statistics                        | Incremental posterior updates of node embeddings based on new evidence         | [Bayesian Inference](https://en.wikipedia.org/wiki/Bayesian_inference)                             |
+| [[Reinforcement Learning (ORPO, EXO)]]                 | Borrowed       | Reinforcement Learning                     | Policy optimization methods for sequential decision-making                     | [ORPO Paper](https://arxiv.org/abs/2403.07691), [EXO Paper](https://arxiv.org/abs/2305.18290)      |
